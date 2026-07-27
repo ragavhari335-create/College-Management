@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact | AI College Assistant</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+
+        <div class="container">
+
+            <a class="navbar-brand fw-bold" href="index.html">
+                🎓 AI College Assistant
+            </a>
+
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbar">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="chatbot.html">Chatbot</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="contact.html">Contact</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <!-- Hero Section -->
+
+    <section class="bg-light py-5">
+
+        <div class="container text-center">
+
+            <h1 class="display-4 fw-bold">
+                Contact Us
+            </h1>
+
+            <p class="lead">
+
+                Have any questions or suggestions? We'd love to hear from you.
+
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Contact Form -->
+
+    <section class="container py-5">
+
+        <div class="row">
+
+            <!-- Contact Details -->
+
+            <div class="col-lg-5 mb-4">
+
+                <div class="card shadow h-100">
+
+                    <div class="card-body">
+
+                        <h3 class="mb-4">
+                            Contact Information
+                        </h3>
+
+                        <p>
+                            <i class="bi bi-geo-alt-fill text-primary"></i>
+                            Karpagam College of Engineering,
+                            Coimbatore, Tamil Nadu
+                        </p>
+
+                        <p>
+                            <i class="bi bi-envelope-fill text-primary"></i>
+                            support@collegeassistant.com
+                        </p>
+
+                        <p>
+                            <i class="bi bi-telephone-fill text-primary"></i>
+                            +91 9876543210
+                        </p>
+
+                        <p>
+                            <i class="bi bi-clock-fill text-primary"></i>
+                            Monday - Saturday
+                            <br>
+                            9:00 AM - 5:00 PM
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Form -->
+
+            <div class="col-lg-7">
+
+                <div class="card shadow">
+
+                    <div class="card-body">
+
+                        <h3 class="mb-4">
+                            Send Message
+                        </h3>
+
+                        <form id="contactForm">
+
+                            <div class="mb-3">
+
+                                <label class="form-label">
+                                    Full Name
+                                </label>
+
+                                <input
+                                    type="text"
+                                    class="form-control"
+                                    id="name"
+                                    placeholder="Enter your name"
+                                    required>
+
+                            </div>
+
+                            <div class="mb-3">
+
+                                <label class="form-label">
+                                    Email Address
+                                </label>
+
+                                <input
+                                    type="email"
+                                    class="form-control"
+                                    id="email"
+                                    placeholder="Enter your email"
+                                    required>
+
+                            </div>
+
+                            <div class="mb-3">
+
+                                <label class="form-label">
+                                    Subject
+                                </label>
+
+                                <input
+                                    type="text"
+                                    class="form-control"
+                                    id="subject"
+                                    placeholder="Subject"
+                                    required>
+
+                            </div>
+
+                            <div class="mb-3">
+
+                                <label class="form-label">
+                                    Message
+                                </label>
+
+                                <textarea
+                                    class="form-control"
+                                    id="message"
+                                    rows="5"
+                                    placeholder="Write your message..."
+                                    required></textarea>
+
+                            </div>
+
+                            <button
+                                type="submit"
+                                class="btn btn-primary w-100">
+
+                                <i class="bi bi-send-fill"></i>
+                                Send Message
+
+                            </button>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer class="bg-dark text-white text-center p-4">
+
+        <p class="mb-0">
+
+            © 2026 AI College Assistant | AI Applications Mini Project
+
+        </p>
+
+    </footer>
+
+    <!-- Bootstrap JS -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Simple Form Validation -->
+
+    <script>
+
+        document.getElementById("contactForm").addEventListener("submit", function (e) {
+
+            e.preventDefault();
+
+            alert("Thank you! Your message has been submitted successfully.");
+
+            this.reset();
+
+        });
+
+    </script>
+
+</body>
+
+</html>
